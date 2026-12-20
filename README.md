@@ -1,0 +1,47 @@
+# Hi, I'm Sunny Kumar 👋
+
+### Aspiring Data Scientist | Python | SQL | Data Analytics | AI/ML
+
+I'm a final-year Computer Science student interested in Data Science, Data Analytics, and Artificial Intelligence.
+
+I'm continuously learning new technologies, strengthening my programming fundamentals, and building practical projects to improve my problem-solving skills.
+
+### 🌐 Connect With Me
+
+- **Portfolio:** [Visit My Website](https://sunny7296.github.io/sunnykumar_demo/)
+- **LinkedIn:** [Connect with me](https://www.linkedin.com/in/sunny-kumar-b766052aa)
+- **Email:** [Contact Me](mailto:sksunnykashyap8986@gmail.com)
+
+### 💻 Technical Skills
+
+- **Programming:** Python, C, C++
+- **Database:** SQL, DBMS
+- **Web Technologies:** HTML, CSS
+- **Tools:** Git, GitHub
+- **Areas of Interest:** Data Science, Data Analytics, AI/ML
+
+### 🚀 Featured Project
+
+**Financial Advisor**
+
+An interactive financial decision-support project.
+
+- [Live Demo](https://buy-or-wait-agent-demo-jh83o4yzudodclxmt9a4az.streamlit.app/)
+
+### 🎓 Education
+
+**Bachelor of Technology (B.Tech)**  
+Computer Science  
+Punjab Technical University  
+Expected Graduation: 2027
+
+### 🎯 Current Goals
+
+- Strengthening Python and SQL skills.
+- Learning Data Analytics and Machine Learning.
+- Building practical projects.
+- Improving problem-solving and programming skills.
+
+---
+
+⭐ *Thanks for visiting my GitHub profile!*
