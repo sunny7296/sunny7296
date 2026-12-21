@@ -36,7 +36,11 @@ I'm continuously learning new technologies, strengthening my programming fundame
 
 An interactive financial decision-support project.
 
-- [Live Demo](https://buy-or-wait-agent-demo-jh83o4yzudodclxmt9a4az.streamlit.app/)
+### 💰 Financial Advisor – Buy or Wait
+
+- **Live Demo:** [Try Project](https://buy-or-wait-agent-demo-jh83o4yzudodclxmt9a4az.streamlit.app/)
+- **Source Code:** [View on GitHub](https://github.com/sunny7296/buy-or-wait-agent-demo)
+- **Original Team Repository:** [View Original Repository](https://github.com/snjygaur/buy-or-wait-agent-demo)
 
 ### 🎓 Education
 
