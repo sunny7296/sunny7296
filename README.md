@@ -20,6 +20,16 @@ I'm continuously learning new technologies, strengthening my programming fundame
 - **Tools:** Git, GitHub
 - **Areas of Interest:** Data Science, Data Analytics, AI/ML
 
+
+## 📊 GitHub Statistics
+
+![GitHub Stats](https://github-readme-stats.vercel.app/api?username=sunny7296&show_icons=true&theme=tokyonight)
+
+![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=sunny7296&layout=compact&theme=tokyonight)
+
+![GitHub Streak](https://streak-stats.demolab.com?user=sunny7296&theme=tokyonight)
+
+
 ### 🚀 Featured Project
 
 **Financial Advisor**
