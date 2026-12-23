@@ -2,7 +2,7 @@
 
 ### Aspiring Data Scientist | Python | SQL | Data Analytics | AI/ML
 
-I'm a final-year Computer Science student interested in Data Science, Data Analytics, and Artificial Intelligence.
+I'm a final-year Computer Science student interested in Data Science, Data Analytics, and Artificial Intelligence & Machine Learning.
 
 I'm continuously learning new technologies, strengthening my programming fundamentals, and building practical projects to improve my problem-solving skills.
 
@@ -45,7 +45,7 @@ I'm continuously learning new technologies, strengthening my programming fundame
 ![GitHub Streak](https://streak-stats.demolab.com?user=sunny7296&theme=tokyonight)
 
 
-### 🚀 Featured Project
+### 🚀 Featured Projects
 
 **Financial Advisor**
 
