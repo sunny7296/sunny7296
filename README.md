@@ -42,6 +42,32 @@ An interactive financial decision-support project.
 - **Source Code:** [View on GitHub](https://github.com/sunny7296/buy-or-wait-agent-demo)
 - **Original Team Repository:** [View Original Repository](https://github.com/snjygaur/buy-or-wait-agent-demo)
 
+### 🐍 Python Projects
+
+A collection of practical Python projects focused on programming and data analysis.
+
+- **Student Performance Analyzer**
+- **Personal Expense Tracker**
+- **Sales Data Analyzer**
+
+🔗 [View Python Projects Repository](https://github.com/sunny7296/python-projects)
+
+### 💻 C/C++ Programming Projects
+
+A collection of beginner-friendly C and C++ programs focused on programming fundamentals, logic building, and problem-solving.
+
+- C Programming Practice
+- C++ Programming Practice
+- Basic Programs and Problem Solving
+
+🔗 [View C/C++ Repository](https://github.com/sunny7296/c-cpp-practice)
+
+### 🌐 Personal Portfolio Website
+
+My personal portfolio showcasing my projects, technical skills, and development journey.
+
+🔗 [Visit My Portfolio](https://sunny7296.github.io/sunnykumar_demo/)
+
 ### 🎓 Education
 
 **Bachelor of Technology (B.Tech)**  
